@@ -1,0 +1,153 @@
+body {
+    margin: 0;
+    background-color: #0B1220;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
+
+p,
+h1 {
+    color: #E5E7EB;
+}
+
+h2 {
+    color: #8492A6;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: #111D32;
+    border-radius: 20px;
+    margin: 30px;
+    padding: 20px;
+}
+
+.bouton-nav {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px 25px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+}
+
+.bouton-nav:hover,
+.bouton-nav.actif {
+    background-color: white;
+    color: teal;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== COLONNE GAUCHE ===== */
+.formation-gauche {
+    align-items: center;
+}
+
+.icone-ecole {
+    font-size: 80px;
+    color: #222;
+}
+
+/* ===== ZONE DES ICÔNES FLOTTANTES ===== */
+.zone-icones {
+    position: relative;
+    padding: 60px;
+
+}
+
+.icone-flottante {
+    position: absolute;
+    font-size: 40px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    animation: flotter 3s ease-in-out infinite;
+    /* Lance l'animation en boucle */
+}
+
+/* Décale chaque icône pour qu'elles ne bougent pas toutes en même temps */
+.icone-flottante:nth-of-type(2) {
+    animation-delay: 0.5s;
+}
+
+.icone-flottante:nth-of-type(3) {
+    animation-delay: 1s;
+}
+
+.icone-flottante:nth-of-type(4) {
+    animation-delay: 1.5s;
+}
+
+/* ===== L'ANIMATION ===== */
+@keyframes flotter {
+    0% {
+        transform: translateY(0);
+    }
+
+    /* Position de départ */
+    50% {
+        transform: translateY(-12px);
+    }
+
+    /* Monte de 12px */
+    100% {
+        transform: translateY(0);
+    }
+
+    /* Redescend */
+}
+
+/* ===== SUR TÉLÉPHONE ===== */
+@media (max-width: 768px) {
+    .icone-flottante {
+        display: none;
+        /* On cache les icônes : trop encombrant sur petit écran */
+    }
+
+    .zone-icones {
+        padding: 0;
+    }
+}
+
+.apprentissage {
+    margin: 30px;
+    transform: translateY(-100px);
+}
+
+.box {
+    border: 2px solid rgba(0, 0, 0, 0.411);
+    border-radius: 20px;
+    padding: 20px 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.box2 {
+    border: 2px solid rgba(0, 0, 0, 0.411);
+    border-radius: 20px;
+    padding: 20px 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.centrage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}

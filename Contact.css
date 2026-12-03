@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    background-color: #0B1220;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    width: 80px;
+    height: 80px;
+}
+
+@font-face {
+    font-family: "textaccueil";
+    src: url(Font/BBHBogle-Regular.ttf);
+}
+
+p {
+    color: #8492A6;
+}
+
+.h1-1 {
+    color: aquamarine;
+    font-size: 60px;
+
+}
+
+.h1-2 {
+    color: #E5E7EB;
+    font-size: 60px;
+
+}
+
+h2 {
+    color: #8492A6;
+    font-family: "textaccueil";
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: #111D32;
+    border-radius: 20px;
+    margin: 30px;
+    padding: 20px;
+}
+
+.bouton-nav {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px 25px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+}
+
+.bouton-nav:hover,
+.bouton-nav.actif {
+    background-color: white;
+    color: teal;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.conteneur {
+    justify-content: space-around;
+    display: flex;
+}
+
+.bouttons {
+    background-color: rgb(0, 193, 193);
+    color: white;
+    border-radius: 20px;
+    border: 1px solid white;
+    height: 30px;
+    width: 80px;
+    font-size: medium;
+    transform: translateX(160px) translateY(15px);
+    transition: all 0.8s ease;
+
+}
+
+.bouttons:hover {
+    background-color: white;
+    color: rgb(0, 193, 193);
+    transform: translateX(160px) translateY(7px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+#email {
+    background-color: #111D32;
+    color: white;
+    height: 40px;
+    width: 380px;
+    border-radius: 10px;
+    border: 1px solid black;
+    transform: translateX(3px);
+}
+
+.zonetextinput {
+    color: white;
+    height: 100px;
+    width: 380px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: #111D32;
+}
+
+.zonetext {
+
+    border-radius: 10px;
+    border: none;
+}
+
+.ZoneContact {
+    width: 400px;
+    height: 320px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: #111D32;
+}
+
+label {
+    color: #E5E7EB;
+}
+
+.box {
+    border: 1px solid #111D32;
+    background-color: #111D32;
+    padding: 20px 10px;
+    border-radius: 20px;
+    width: 230px;
+    height: 120px;
+    justify-content: center;
+    align-content: center;
+}
+
+.pEmail {
+    transform: translateX(43%);
+    color: #E5E7EB;
+    font-family: "textacceuil";
+}
+
+.pEmail1 {
+    transform: translateX(42%);
+    color: #E5E7EB;
+    font-family: "textacceuil";
+}

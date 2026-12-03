@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="français">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Contact.css">
+    <title>Contact</title>
+</head>
+
+<body>
+    <nav class="menu">
+        <a href="Acceuil.html" class="bouton-nav">Accueil</a>
+        <a href="Presentation.html" class="bouton-nav ">Présentation</a>
+        <a href="Formation.html" class="bouton-nav">Formation</a>
+        <a href="Documentation.html" class="bouton-nav">Documentation</a>
+        <a href="Programmation.html" class="bouton-nav">Programmation</a>
+        <a href="Contact.html" class="bouton-nav actif">Me Contacter</a>
+    </nav>
+
+    <div class="conteneur">
+        <div>
+            <div class="zonetext">
+                <h2 class="h1-1">Une idee ? Un projets ?</h2>
+                <h2 class="h1-2">Parlon-en Enssemble.</h2>
+                <p>
+                    Je suis disponible pour répondre a vos questions <br>
+                    échanger sur vos projets ou simplement discuter
+                </p>
+            </div>
+            <div class="zonetext">
+                <h2>Reseau Sociaux</h2>
+            </div>
+            <div class="conteneur">
+                <div class="box">
+                    <img src="icon/e-mail.png" alt="Mail">
+                    <p>Email: benjamin.tel@orange.fr</p>
+                </div>
+                <div class="box">
+                    <img src="icon/discorde.png" alt="discord">
+                    <p>discord: Benji</p>
+                </div>
+            </div>
+        </div>
+
+
+        <form action="https://formsubmit.co/benjamin.tel@ltpdampierre.fr" method="POST">
+            <div class="ZoneContact">
+
+                <div>
+                    <label for="email"></label>
+                    <p class="pEmail">Email</p>
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+
+                <div>
+                    <p class="pEmail1">Message</p>
+                    <textarea class="zonetextinput" id="message" name="message" placeholder="Zone de text"
+                        required></textarea>
+                </div>
+
+                <div>
+                    <button type="submit" class="bouttons">Envoyer</button>
+                </div>
+
+                <!-- Options cachées -->
+                <input type="hidden" name="_subject" value="Nouveau message depuis mon site">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

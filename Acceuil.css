@@ -1,0 +1,110 @@
+@font-face {
+    font-family: "textaccueil";
+    src: url(Font/BBHBogle-Regular.ttf);
+}
+
+body {
+    margin: 0;
+    background-color: #0B1220;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    justify-content: center;
+    display: flex;
+    height: 50px;
+    width: 50px;
+    transform: translateY(200px) translateX(600px);
+
+}
+
+p,
+h1 {
+    color: #E5E7EB;
+}
+
+h2 {
+    color: #8492A6;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: #111D32;
+    border-radius: 20px;
+    margin: 30px;
+    padding: 20px;
+}
+
+.bouton-nav {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px 25px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+}
+
+.bouton-nav:hover,
+.bouton-nav.actif {
+    background-color: white;
+    color: teal;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Titre centré dans l'espace restant */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titre {
+    text-align: center;
+    font-family: "textaccueil", cursive;
+    font-size: 50px;
+    line-height: 1.6;
+    margin: 0;
+    transform: translateY(100px);
+}
+
+.titre1 {
+    text-align: center;
+    font-family: "textaccueil", cursive;
+    font-size: 50px;
+    line-height: 1.6;
+    margin: 0;
+    transform: translateY(50px);
+}
+
+/* Bas de page */
+.texte-explicatif {
+    text-align: center;
+    padding: 20px;
+}
+
+.TextPresentation {
+    justify-content: center;
+    display: flex;
+    transform: translateY(300px) translateX(150px);
+    border: 2px solid #8492A6;
+    padding: 10px 5px;
+    font-size: large;
+    width: 1000px;
+    border-radius: 20px;
+}
+
+.centrage {
+    justify-content: center;
+    display: flex;
+    transform: translateY(200px);
+}

@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    background-color: #0B1220;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+p,
+h1 {
+    color: #E5E7EB;
+}
+
+h2 {
+    color: #8492A6;
+}
+
+
+
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: #111D32;
+    border-radius: 20px;
+    margin: 30px;
+    padding: 20px;
+}
+
+.bouton-nav {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px 25px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+}
+
+.bouton-nav:hover,
+.bouton-nav.actif {
+    background-color: white;
+    color: teal;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.conteneur {
+    justify-content: space-around;
+    display: flex;
+}
+
+.contenu {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.textcontenu {
+    justify-content: space-around;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+img {
+    height: 100px;
+    width: 100px;
+}
+
+#ouvrir {
+    background-color: turquoise;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.8s ease;
+}
+
+#ouvrir2 {
+    background-color: turquoise;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.8s ease;
+}
+
+#ouvrir3 {
+    background-color: turquoise;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.8s ease;
+}
+
+#ouvrir4 {
+    background-color: turquoise;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.8s ease;
+}
+
+#ouvrir5 {
+    background-color: turquoise;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.8s ease;
+}
+
+#ouvrir2:hover,
+#ouvrir3:hover,
+#ouvrir4:hover,
+#ouvrir5:hover,
+#ouvrir:hover {
+    background-color: rgb(19, 58, 54);
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: none;
+    transform: translateY(-4px);
+}
+
+#mon-image {
+    width: 100px;
+    height: 100px;
+    transform: translateZ(100px);
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+dialog {
+    border: none;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    background-color: #111D32;
+}
+
+/* Le fond assombri derrière la modale */
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}

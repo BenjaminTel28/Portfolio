@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    background-color: #0B1220;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    color: #c1c2c4;
+}
+
+h1 {
+    color: #E5E7EB;
+    font-size: xx-large;
+    font-family: "textTitre";
+}
+
+h2,
+h3 {
+    color: #8492A6;
+    font-family: "textTitre";
+    font-size: xx-large;
+}
+
+ul {
+    color: #c1c2c4;
+}
+
+strong {
+    color: #E5E7EB;
+}
+
+
+@font-face {
+    font-family: "textTitre";
+    src: url(Font/BBHBogle-Regular.ttf);
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: #111D32;
+    border-radius: 20px;
+    margin: 30px;
+    padding: 20px;
+}
+
+.bouton-nav {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px 25px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+}
+
+.bouton-nav:hover,
+.bouton-nav.actif {
+    background-color: white;
+    color: teal;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.deux-colonnes {
+    justify-content: space-around;
+    display: flex;
+}
+
+.photo {
+    border: none;
+    width: 100px;
+    height: 100px;
+    transform: translateY(-10px) translateX(-5px);
+}
+
+.centrage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.box {
+    border: 1px solid #111D32;
+    padding: 20px 10px;
+    background-color: #111D32;
+}
+
+.pBox {
+    font-size: medium;
+    color: #c1c2c4;
+    font-family: "textacceuil";
+}
+
+.etiquette {
+    border: 1px solid #0B1220;
+    background-color: #0B1220;
+    width: 200px;
+    height: 40px;
+    border-radius: 30px;
+}
+
+.pEtiquette {
+    font-size: 15px;
+    transform: translateX(25px) translateY(-3px);
+    color: #8492A6;
+}
+
+.pEtiquette1 {
+    font-size: 15px;
+    transform: translateX(15px) translateY(-3px);
+    color: #8492A6;
+}
+
+.pEtiquette2 {
+    font-size: 15px;
+    transform: translateX(10px) translateY(-3px);
+    color: #8492A6;
+}
+
+.iconPre {
+    border: none;
+    width: 100px;
+    height: 100px;
+}
+
+dialog {
+    border: none;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    background-color: #111D32;
+}
+
+/* Le fond assombri derrière la modale */
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+#ouvrir {
+    height: 100px;
+    width: 300px;
+    border: 1px solid #172845;
+    background-color: #172845;
+    border-radius: 20px;
+    transition: all 1s ease;
+    font-size: large;
+    font-family: "textTitre";
+    color: #c1c2c4;
+}
+
+#ouvrir:hover {
+    transform: translateY(-4px);
+    background-color: #8492A6;
+}
